@@ -1,12 +1,12 @@
 {
-  "current_update_time": "2026-12-27 00:44:19",
+  "current_update_time": "2026-12-28 01:36:10",
   "count_new_papers": {
-    "All": 2272,
+    "All": 2313,
     "Classification Failed": 500
   },
   "count_all_papers": {
-    "All": 45255,
-    "Classification Failed": 26215
+    "All": 44286,
+    "Classification Failed": 25734
   },
   "recent_days": 10,
   "dates": [
@@ -96,8 +96,7 @@
     "2026-10-02",
     "2026-10-01",
     "2026-09-30",
-    "2026-09-29",
-    "2026-09-28"
+    "2026-09-29"
   ],
   "by_date_base": "web/by_date/"
 }
